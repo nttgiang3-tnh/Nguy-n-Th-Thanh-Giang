@@ -1,0 +1,7 @@
+{
+  "name": "Smart English Companion",
+  "description": "An AI-powered English self-study app for Grade 10 Global Success students. Includes Vocabulary, Grammar, Listening, Reading, Writing, Speaking, Flashcards, Mindmaps, Unit Reviews, and an AI Tutor that interacts live in Speaking sections.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
